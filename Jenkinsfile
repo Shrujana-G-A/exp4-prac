@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-      PYTHON = "C:\\Program Files\\Python314\\python.exe"
+      PYTHON = 'C:\\Program Files\\Python314\\python.exe'
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
     }
